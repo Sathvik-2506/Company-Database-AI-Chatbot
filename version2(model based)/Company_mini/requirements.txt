@@ -1,0 +1,9 @@
+vanna[chromadb]
+streamlit
+transformers
+bitsandbytes
+accelerate
+torch
+pandas
+pymysql
+cryptography

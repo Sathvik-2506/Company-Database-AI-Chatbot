@@ -1,0 +1,99 @@
+question,intent
+
+show employees,employee_list
+list employees,employee_list
+display employees,employee_list
+show all employees,employee_list
+
+show departments,department_list
+list departments,department_list
+display departments,department_list
+
+show managers,manager_list
+list managers,manager_list
+
+count employees,employee_count
+how many employees,employee_count
+number of employees,employee_count
+
+highest salary employee,highest_salary
+employee with highest salary,highest_salary
+
+lowest salary employee,lowest_salary
+employee with lowest salary,lowest_salary
+
+who is virat kohli,out_of_scope
+tell me a joke,out_of_scope
+weather today,out_of_scope
+
+show employees older than 30,employee_age_filter
+employees above age 25,employee_age_filter
+list employees older than 40,employee_age_filter
+
+show employees with salary above 50000,employee_salary_filter
+employees earning more than 60000,employee_salary_filter
+salary greater than 45000,employee_salary_filter
+
+show employees in department 101,employee_department_filter
+employees from department 102,employee_department_filter
+
+who reports to EMP001,employee_reporting_filter
+employees reporting to EMP002,employee_reporting_filter
+
+what percentage of total salary belongs to employee,salary_percentage
+give me salary percentage,salary_percentage
+salary contribution percentage,salary_percentage
+employee salary share,salary_percentage
+salary contribution of employee,salary_percentage
+
+what is total salary,total_salary
+show total salary,total_salary
+sum of salaries,total_salary
+calculate total salary,total_salary
+
+what is average salary,average_salary
+average employee salary,average_salary
+
+maximum salary,max_salary
+highest salary value,max_salary
+
+minimum salary,min_salary
+lowest salary value,min_salary
+
+count employees,employee_count
+how many employees,employee_count
+
+salary contribution of nisha,salary_percentage
+percentage of nisha salary,salary_percentage
+
+show employee details,employee_details
+display employee details,employee_details
+show details of employee,employee_details
+show information of employee,employee_details
+
+show details of nisha,employee_details
+show details of rahul,employee_details
+show details of rohith,employee_details
+show details of david,employee_details
+
+
+employee with highest salary,highest_salary
+who has highest salary,highest_salary
+highest salary employee,highest_salary
+show employee with highest salary,highest_salary
+top paid employee,highest_salary
+who earns the most salary,highest_salary
+employee earning maximum salary,highest_salary
+
+employee with lowest salary,lowest_salary
+who has lowest salary,lowest_salary
+lowest salary employee,lowest_salary
+show employee with lowest salary,lowest_salary
+employee earning minimum salary,lowest_salary
+who earns the least salary,lowest_salary
+
+employees above average salary,above_average_salary
+who earns more than average salary,above_average_salary
+
+employees below average salary,below_average_salary
+who earns less than average salary,below_average_salary

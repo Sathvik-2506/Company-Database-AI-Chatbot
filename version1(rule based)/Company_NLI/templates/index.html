@@ -1,0 +1,59 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Company NLI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Company Database Chatbot</h2>
+
+<div id="chatbox"></div>
+
+<input type="text" id="msg">
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+</div>
+
+<script>
+
+async function sendMessage(){
+
+let msg =
+document.getElementById("msg").value;
+
+let response =
+await fetch("/chat",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+message:msg
+})
+
+});
+
+let data =
+await response.json();
+
+document.getElementById("chatbox").innerHTML +=
+"<p><b>You:</b> " + msg + "</p>" +
+"<p><b>Bot:</b> " + data.response + "</p>";
+}
+
+</script>
+
+</body>
+</html>
